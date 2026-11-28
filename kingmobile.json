@@ -40,33 +40,6 @@
             "isExp": false
         },
         {
-            "name": "RU DON",
-            "key": "0e3b986f61978de22ae76bd979b80e0bf98d7431aeb09dc4d0badc07dff3d18a",
-            "expiry": "2026-11-24",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "RAJU KUMAR",
-            "key": "cfe335828b1785a8c8abbcac4784e635c57648cb3c2589df068274a1ff8cfe3e",
-            "expiry": "2026-11-25",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "K BHAI",
-            "key": "a805af80cc69dce32c404c5d95af6c5db4b0b7aba3fe44fc176a71854a3d8e1b",
-            "expiry": "2026-11-26",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "IMRAN ALI",
             "key": "f6ce795d09462b337e5a16699d008ee6cd351ff016b1b4c8331631c24b65b8cb",
             "expiry": "2026-11-30",
@@ -250,7 +223,10 @@
             "name": "M R",
             "key": "3dc006f9e9b89f33a40338fba8375e6d86f3967145556946b9accba289a04beb",
             "expiry": "2026-12-28",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "31D LEFT"
         }
     ]
 }
