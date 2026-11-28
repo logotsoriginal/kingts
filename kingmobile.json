@@ -222,7 +222,7 @@
         {
             "name": "M R",
             "key": "3dc006f9e9b89f33a40338fba8375e6d86f3967145556946b9accba289a04beb",
-            "expiry": "2026-12-28",
+            "expiry": "2026-12-30",
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
