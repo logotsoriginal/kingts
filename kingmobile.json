@@ -231,8 +231,11 @@
         {
             "name": "RINTU",
             "key": "1883114a7536c0402d9fc35e4caa372c0b551e7e8d770dea2af47340727ee5b2",
-            "expiry": "2026-12-29",
-            "mode": "vip"
+            "expiry": "2026-12-31",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "31D LEFT"
         }
     ]
 }
