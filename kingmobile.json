@@ -235,7 +235,13 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "31D LEFT"
+            "st": "33D LEFT"
+        },
+        {
+            "name": "VIJAY KAJALE",
+            "key": "42a58d5a6ea696fb5e7dec0ca48e0de42a5dbd0f5c882045197f38106f4d042f",
+            "expiry": "2026-12-29",
+            "mode": "vip"
         }
     ]
 }
