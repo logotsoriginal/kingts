@@ -69,11 +69,11 @@
         {
             "name": "RISHIKESH",
             "key": "a77e00c79e901a8b5bf551f4ba59fe01d3d49f9c771369325978e3a7639eeb4b",
-            "expiry": "2027-01-02",
+            "expiry": "2027-01-05",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "2D LEFT"
+            "st": "33D LEFT"
         },
         {
             "name": "CC",
