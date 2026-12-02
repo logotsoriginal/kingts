@@ -258,8 +258,11 @@
         {
             "name": "RAHUL KUMAR",
             "key": "e02b772b4cd0ae3475e13e03c2fe6171cd053ab9ab681afa7238775661ee286e",
-            "expiry": "2027-01-02",
-            "mode": "vip"
+            "expiry": "2027-01-05",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
         }
     ]
 }
