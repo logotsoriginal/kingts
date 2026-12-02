@@ -258,8 +258,11 @@
         {
             "name": "DEBKUMAR DAS",
             "key": "78168f313a6eff60d9292a7560a3037977a1da1957427097de9b27c32022b374",
-            "expiry": "2027-01-02",
-            "mode": "vip"
+            "expiry": "2027-01-04",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
         }
     ]
 }
