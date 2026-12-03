@@ -40,24 +40,6 @@
             "isExp": false
         },
         {
-            "name": "IMRAN ALI",
-            "key": "f6ce795d09462b337e5a16699d008ee6cd351ff016b1b4c8331631c24b65b8cb",
-            "expiry": "2026-11-30",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "SUNIL",
-            "key": "6be841af2ce594fc08887596fa1f05e7840f27754813d6a5638dfa93cf583d53",
-            "expiry": "2026-12-01",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "DEEPAK SHARMA",
             "key": "1cd66941e8d433268f2b0a8974fc71c965a8080791d5915ed504555fc312a7d6",
             "expiry": "2026-12-02",
@@ -268,7 +250,10 @@
             "name": "DEEPAK KUMAR",
             "key": "f03190690102b5e4f60a9e878776ef2804e59e6f510f31ccd896d3e619f2e290",
             "expiry": "2027-01-03",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
         }
     ]
 }
