@@ -40,15 +40,6 @@
             "isExp": false
         },
         {
-            "name": "DEEPAK SHARMA",
-            "key": "1cd66941e8d433268f2b0a8974fc71c965a8080791d5915ed504555fc312a7d6",
-            "expiry": "2026-12-02",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "RISHIKESH",
             "key": "a77e00c79e901a8b5bf551f4ba59fe01d3d49f9c771369325978e3a7639eeb4b",
             "expiry": "2027-01-05",
@@ -56,24 +47,6 @@
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
             "st": "31D LEFT"
-        },
-        {
-            "name": "CC",
-            "key": "aad1da09c7775879b28cb90036db3c1aab6076ffe3cef67530c749afbe271549",
-            "expiry": "2026-12-03",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "SUFIYAN SHAIKH",
-            "key": "eec675535d4ae09026d4d202eb8715c401efaa8926a21d57ca8666355f107905",
-            "expiry": "2026-12-03",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
         },
         {
             "name": "RISHABH SHARMA",
@@ -271,7 +244,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "32D LEFT"
+            "st": "34D LEFT"
         }
     ]
 }
