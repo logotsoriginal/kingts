@@ -267,8 +267,11 @@
         {
             "name": "J M D {SHIVA JI BOSS}",
             "key": "f7fd8480ed2efc2ca71d15b05f641821f9ff3ef4468b5978811513c1369b683a",
-            "expiry": "2027-01-06",
-            "mode": "vip"
+            "expiry": "2027-01-08",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
         }
     ]
 }
