@@ -13,7 +13,7 @@
             "mode": "vip",
             "c": "var(--ios-green)",
             "x": 0,
-            "st": "1394D LEFT",
+            "st": "1389D LEFT",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false
         },
@@ -166,54 +166,54 @@
             "key": "2d7a5442afce7b29d5d66e2922ccd4707decddbe6a27cb0116c5e310cdb40d0f",
             "expiry": "2026-12-08",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "0D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "VIJAY",
             "key": "a1818abeb09f89754cf780fa590cdd43246402dd1a8302cf74ab4b52f473af36",
             "expiry": "2026-12-09",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "1D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "KRISHNAMOHAN SAHANI",
             "key": "132890e5543ab3b915ff1ab59db533bd5a2737f4c6c9b2576078fda5a95db301",
             "expiry": "2026-12-09",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "1D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "ABHISHEK RAJ",
             "key": "a6c8b155d46bdfb97e628ae64fb1b76ea8cde519158b115ee8f82b1f6dd4b186",
             "expiry": "2026-12-09",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "1D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "SANJEEV",
             "key": "ffeba173c2aed297d326ef0e8565a1b94c09bb325332d1e54c04912ea2d11cf6",
             "expiry": "2026-12-10",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "2D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "SUNIL",
             "key": "427d24fdd1584f7c5503f5919dfa3db3270c5be16f2d547929e08d8680bd8e39",
             "expiry": "2026-12-12",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "4D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "RATNESH RAJBHAR",
@@ -222,25 +222,25 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "13D LEFT"
+            "st": "8D LEFT"
         },
         {
             "name": "CDD SONI",
             "key": "157d5b1dadf85a3f887eb8507585473836ec9293335b56bb6131164deedbcbdd",
             "expiry": "2026-12-14",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "6D LEFT"
+            "st": "1D LEFT"
         },
         {
             "name": "MR X",
             "key": "357079bf2d19e04696da69b8f3eb951ebe6c8ffc34050dd5f4937778db43213c",
             "expiry": "2026-12-15",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "7D LEFT"
+            "st": "2D LEFT"
         },
         {
             "name": "FAIYAZ AHMED",
@@ -249,7 +249,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "13D LEFT"
+            "st": "8D LEFT"
         },
         {
             "name": "RINTU",
@@ -258,7 +258,13 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "25D LEFT"
+            "st": "20D LEFT"
+        },
+        {
+            "name": "DEMO",
+            "key": "a7d8e993065c080f86ae620c22d3644fa679c8d208a103ea3b23193ab22f9903",
+            "expiry": "2026-12-15",
+            "mode": "vip"
         }
     ]
 }
