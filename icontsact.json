@@ -263,8 +263,11 @@
         {
             "name": "DEMO",
             "key": "a7d8e993065c080f86ae620c22d3644fa679c8d208a103ea3b23193ab22f9903",
-            "expiry": "2026-12-15",
-            "mode": "vip"
+            "expiry": "2026-12-18",
+            "mode": "vip",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
+            "isExp": false,
+            "st": "2D LEFT"
         }
     ]
 }
