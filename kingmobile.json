@@ -13,7 +13,7 @@
             "mode": "vip",
             "c": "var(--ios-green)",
             "x": 0,
-            "st": "20D LEFT",
+            "st": "14D LEFT",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false
         },
@@ -24,7 +24,7 @@
             "mode": "vip",
             "c": "var(--ios-green)",
             "x": 0,
-            "st": "1392D LEFT",
+            "st": "1386D LEFT",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false
         },
@@ -35,7 +35,7 @@
             "mode": "vip",
             "c": "var(--ios-green)",
             "x": 0,
-            "st": "21D LEFT",
+            "st": "15D LEFT",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false
         },
@@ -46,70 +46,34 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "26D LEFT"
-        },
-        {
-            "name": "RISHABH SHARMA",
-            "key": "c209b2ca4fd5f8be7716c0f359135b5f1cc4f2d073cf8985191998a8b933ce2b",
-            "expiry": "2026-12-05",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "D KUMAR",
-            "key": "00f486786e89221b1d93deabc7fd037e5702d1a5c4142d216360c99db2bbda2d",
-            "expiry": "2026-12-07",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "VIJAY",
-            "key": "4b9f2f51d3be6e5e2f6bb13c40d88bea013c5293bf518974c09a7b4a594622d7",
-            "expiry": "2026-12-10",
-            "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "0D LEFT"
-        },
-        {
-            "name": "SAMRAT",
-            "key": "02e4e047c85a3062e049259a42ea3fd2998fdc31a8c7708d5f3eb6c8c4b3cd06",
-            "expiry": "2026-12-12",
-            "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "2D LEFT"
+            "st": "20D LEFT"
         },
         {
             "name": "SUFIYAN SHAIKH",
             "key": "bebec156e6c3733044b7aa5d451fecfceca4d3037562e0da7caf39a204ae02e9",
             "expiry": "2026-12-16",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "6D LEFT"
+            "st": "0D LEFT"
         },
         {
             "name": "ALAMGIR HOSSAIN",
             "key": "fcb389a75f8072210ff96cc87d7c4910b5413c0891cfdf78f6b33eaa6f737864",
             "expiry": "2026-12-16",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "6D LEFT"
+            "st": "0D LEFT"
         },
         {
             "name": "RAM",
             "key": "b202987beb081a6dcffb9ff047298b0359292d6c2043669584e78dd4cb502c35",
             "expiry": "2026-12-20",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "10D LEFT"
+            "st": "4D LEFT"
         },
         {
             "name": "MOHIT MALVIYA",
@@ -118,7 +82,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "12D LEFT"
+            "st": "6D LEFT"
         },
         {
             "name": "PRAKASH PRAJAPATI",
@@ -127,7 +91,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "12D LEFT"
+            "st": "6D LEFT"
         },
         {
             "name": "RAHUL SINGH",
@@ -136,7 +100,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "15D LEFT"
+            "st": "9D LEFT"
         },
         {
             "name": "GOPAL BHANDGE",
@@ -145,7 +109,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "15D LEFT"
+            "st": "9D LEFT"
         },
         {
             "name": "SONU KUMAR",
@@ -154,7 +118,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "15D LEFT"
+            "st": "9D LEFT"
         },
         {
             "name": "RAZZ",
@@ -163,7 +127,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "15D LEFT"
+            "st": "9D LEFT"
         },
         {
             "name": "ROHIT",
@@ -172,7 +136,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "17D LEFT"
+            "st": "11D LEFT"
         },
         {
             "name": "M R",
@@ -181,7 +145,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "20D LEFT"
+            "st": "14D LEFT"
         },
         {
             "name": "VIJAY KAJALE",
@@ -190,7 +154,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "19D LEFT"
+            "st": "13D LEFT"
         },
         {
             "name": "INDRANIL PATRA",
@@ -199,7 +163,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "19D LEFT"
+            "st": "13D LEFT"
         },
         {
             "name": "DEBKUMAR DAS",
@@ -208,7 +172,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "25D LEFT"
+            "st": "19D LEFT"
         },
         {
             "name": "RAHUL KUMAR",
@@ -217,7 +181,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "26D LEFT"
+            "st": "20D LEFT"
         },
         {
             "name": "DEEPAK KUMAR",
@@ -226,7 +190,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "24D LEFT"
+            "st": "18D LEFT"
         },
         {
             "name": "NN KUMAR",
@@ -235,7 +199,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "28D LEFT"
+            "st": "22D LEFT"
         },
         {
             "name": "J M D {SHIVA JI BOSS}",
@@ -244,7 +208,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "29D LEFT"
+            "st": "23D LEFT"
         },
         {
             "name": "RITESH ANAND",
@@ -253,13 +217,16 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "32D LEFT"
+            "st": "26D LEFT"
         },
         {
             "name": "VIJAY",
             "key": "957fd3b1ac499c67d23081939814b1920cbb094cb2130300e220135edba5552f",
             "expiry": "2027-01-11",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "26D LEFT"
         }
     ]
 }
