@@ -244,7 +244,13 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "32D LEFT"
+            "st": "34D LEFT"
+        },
+        {
+            "name": "RAHUL DAS",
+            "key": "42be72c5ab6640c4248688773b8c90955b31898f9f8f8dcdc6c29acc1c76421d",
+            "expiry": "2027-01-18",
+            "mode": "vip"
         }
     ]
 }
