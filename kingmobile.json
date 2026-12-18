@@ -232,6 +232,15 @@
             "name": "IRFAN SAMEER",
             "key": "d9c66c785a7e3f9aa148df5ab56924121266760dee6249aa67ecdcc104db6d05",
             "expiry": "2027-01-20",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
+        },
+        {
+            "name": "H8SSRMS",
+            "key": "33f62f071371e574a0c4c022b6ca77095507922997288adc3304fc6a6e2756da",
+            "expiry": "2026-12-20",
             "mode": "vip"
         }
     ]
