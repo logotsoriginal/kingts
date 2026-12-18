@@ -13,7 +13,7 @@
             "mode": "vip",
             "c": "var(--ios-green)",
             "x": 0,
-            "st": "1389D LEFT",
+            "st": "1385D LEFT",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false
         },
@@ -220,36 +220,36 @@
             "key": "6e056d57c7f75bea4b87f311703f509467e763b5a59216414eb2601f56f236e6",
             "expiry": "2026-12-21",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "8D LEFT"
+            "st": "4D LEFT"
         },
         {
             "name": "CDD SONI",
             "key": "157d5b1dadf85a3f887eb8507585473836ec9293335b56bb6131164deedbcbdd",
             "expiry": "2026-12-14",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "1D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "MR X",
             "key": "357079bf2d19e04696da69b8f3eb951ebe6c8ffc34050dd5f4937778db43213c",
             "expiry": "2026-12-15",
             "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "2D LEFT"
+            "color": "text-rose-600 bg-rose-50 border-rose-200",
+            "isExp": true,
+            "st": "EXPIRED"
         },
         {
             "name": "FAIYAZ AHMED",
             "key": "1e9a4bde4d61c1eee760670b14994673ba6d21428c210e095fb89659eabd9595",
             "expiry": "2026-12-21",
             "mode": "vip",
-            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "8D LEFT"
+            "st": "4D LEFT"
         },
         {
             "name": "RINTU",
@@ -258,16 +258,7 @@
             "mode": "vip",
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
-            "st": "20D LEFT"
-        },
-        {
-            "name": "DEMO",
-            "key": "a7d8e993065c080f86ae620c22d3644fa679c8d208a103ea3b23193ab22f9903",
-            "expiry": "2026-12-18",
-            "mode": "vip",
-            "color": "text-amber-600 bg-amber-50 border-amber-200",
-            "isExp": false,
-            "st": "2D LEFT"
+            "st": "16D LEFT"
         }
     ]
 }
