@@ -49,24 +49,6 @@
             "st": "19D LEFT"
         },
         {
-            "name": "SUFIYAN SHAIKH",
-            "key": "bebec156e6c3733044b7aa5d451fecfceca4d3037562e0da7caf39a204ae02e9",
-            "expiry": "2026-12-16",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
-            "name": "ALAMGIR HOSSAIN",
-            "key": "fcb389a75f8072210ff96cc87d7c4910b5413c0891cfdf78f6b33eaa6f737864",
-            "expiry": "2026-12-16",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "RAM",
             "key": "b202987beb081a6dcffb9ff047298b0359292d6c2043669584e78dd4cb502c35",
             "expiry": "2026-12-20",
@@ -244,7 +226,7 @@
             "mode": "vip",
             "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
-            "st": "3D LEFT"
+            "st": "2D LEFT"
         }
     ]
 }
