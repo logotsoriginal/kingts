@@ -227,6 +227,12 @@
             "color": "text-amber-600 bg-amber-50 border-amber-200",
             "isExp": false,
             "st": "2D LEFT"
+        },
+        {
+            "name": "ΑΝΙΚΗACKER",
+            "key": "4bfa35f5825fb2488cb30bd0f2956577e0ba8d991654dc3ae7e4f6165d07a53f",
+            "expiry": "2027-01-18",
+            "mode": "vip"
         }
     ]
 }
