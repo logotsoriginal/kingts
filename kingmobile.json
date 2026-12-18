@@ -240,8 +240,11 @@
         {
             "name": "H8SSRMS",
             "key": "33f62f071371e574a0c4c022b6ca77095507922997288adc3304fc6a6e2756da",
-            "expiry": "2026-12-20",
-            "mode": "vip"
+            "expiry": "2026-12-19",
+            "mode": "vip",
+            "color": "text-amber-600 bg-amber-50 border-amber-200",
+            "isExp": false,
+            "st": "3D LEFT"
         }
     ]
 }
