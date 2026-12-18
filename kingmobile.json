@@ -259,7 +259,10 @@
             "name": "PRINCE JOY",
             "key": "d784126b0f5ac2165e97e7a9ed34a067454f6078e88b92b6e604a2b58f8f80a2",
             "expiry": "2027-01-20",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
         }
     ]
 }
