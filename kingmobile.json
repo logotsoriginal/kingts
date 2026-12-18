@@ -250,6 +250,15 @@
             "name": "RAHUL DAS",
             "key": "42be72c5ab6640c4248688773b8c90955b31898f9f8f8dcdc6c29acc1c76421d",
             "expiry": "2027-01-18",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
+        },
+        {
+            "name": "PRINCE JOY",
+            "key": "d784126b0f5ac2165e97e7a9ed34a067454f6078e88b92b6e604a2b58f8f80a2",
+            "expiry": "2027-01-20",
             "mode": "vip"
         }
     ]
