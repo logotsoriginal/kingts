@@ -240,8 +240,11 @@
         {
             "name": "RAVI KUMAR",
             "key": "e29018868c7ae3041b175891b33b5c4a54438f7ac7380235196fd2408ba64bb4",
-            "expiry": "2027-01-18",
-            "mode": "vip"
+            "expiry": "2027-01-20",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
         }
     ]
 }
