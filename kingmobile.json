@@ -277,6 +277,15 @@
             "name": "ARYAN KUMAR",
             "key": "b970d4501dcd3cdb242a68ea9b04c2f10cd755849dc88e3b1f03e6c3e44222f4",
             "expiry": "2027-01-21",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
+        },
+        {
+            "name": "SARIF KHAN",
+            "key": "4999dc7213f0d8d1206ecd554106181dcb6e9cd0a35825c83647145e3ad46a57",
+            "expiry": "2027-01-21",
             "mode": "vip"
         }
     ]
