@@ -308,12 +308,6 @@
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
             "st": "34D LEFT"
-        },
-        {
-            "name": "RIZU",
-            "key": "2769a48c337e34244dbb012dc8da08e260817910f887ff170ddfbfe7708145d0",
-            "expiry": "2027-01-20",
-            "mode": "vip"
         }
     ]
 }
