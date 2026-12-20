@@ -304,6 +304,15 @@
             "name": "ESANI",
             "key": "6d4cd4b0016a25412d758d9a6359abf3e686c3964f7d2d58148b885a364a267e",
             "expiry": "2027-01-22",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
+        },
+        {
+            "name": "RIZU",
+            "key": "2769a48c337e34244dbb012dc8da08e260817910f887ff170ddfbfe7708145d0",
+            "expiry": "2027-01-20",
             "mode": "vip"
         }
     ]
