@@ -295,7 +295,10 @@
             "name": "SHIVAM",
             "key": "688d9a1884c9d02bc2326f77c6fc507175d37d2ce51021ba1232cacabc5b3713",
             "expiry": "2027-01-22",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
         }
     ]
 }
