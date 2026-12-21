@@ -220,15 +220,6 @@
             "st": "31D LEFT"
         },
         {
-            "name": "H8SSRMS",
-            "key": "33f62f071371e574a0c4c022b6ca77095507922997288adc3304fc6a6e2756da",
-            "expiry": "2026-12-19",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "ΑΝΙΚΗACKER",
             "key": "4bfa35f5825fb2488cb30bd0f2956577e0ba8d991654dc3ae7e4f6165d07a53f",
             "expiry": "2027-01-18",
@@ -313,7 +304,10 @@
             "name": "SHIVAM GUPTA",
             "key": "39586dd3aae51d8d79e963deb7446ec91c9b7c788754106f15ba71d7b6484a3e",
             "expiry": "2027-01-23",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
         }
     ]
 }
