@@ -308,6 +308,12 @@
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
             "st": "34D LEFT"
+        },
+        {
+            "name": "VIKAS",
+            "key": "6b2bd7f31b22d6af6363ac40d8be7fb580de75f20b65c161d839fc6a3217a2b3",
+            "expiry": "2027-01-23",
+            "mode": "vip"
         }
     ]
 }
