@@ -326,6 +326,12 @@
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
             "st": "36D LEFT"
+        },
+        {
+            "name": "THE RUNEWAY",
+            "key": "e0caad97bbe7d0e371c0f237b587099fbbd60d2172e0428703b57534d09d69b2",
+            "expiry": "2027-01-23",
+            "mode": "vip"
         }
     ]
 }
