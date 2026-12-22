@@ -348,8 +348,11 @@
         {
             "name": "SUNIL GOND",
             "key": "6a5cd56ff059205b1ca9048dc069a286835c9bdf8ce04a57a68244a88ba25336",
-            "expiry": "2027-01-24",
-            "mode": "vip"
+            "expiry": "2027-01-25",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
         }
     ]
 }
