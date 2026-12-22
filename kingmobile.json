@@ -362,6 +362,12 @@
             "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
             "isExp": false,
             "st": "32D LEFT"
+        },
+        {
+            "name": "PAPPU SING",
+            "key": "3c732c30b84c29d35348a718588ebb947c73ad27a5f81397f797f629ed09ec79",
+            "expiry": "2027-01-22",
+            "mode": "vip"
         }
     ]
 }
