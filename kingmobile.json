@@ -49,15 +49,6 @@
             "st": "15D LEFT"
         },
         {
-            "name": "RAM",
-            "key": "b202987beb081a6dcffb9ff047298b0359292d6c2043669584e78dd4cb502c35",
-            "expiry": "2026-12-20",
-            "mode": "vip",
-            "color": "text-rose-600 bg-rose-50 border-rose-200",
-            "isExp": true,
-            "st": "EXPIRED"
-        },
-        {
             "name": "MOHIT MALVIYA",
             "key": "c2e417a6b3ea99c3509b7994b59120dd4ee3bdcce0eb0d28a891a6adfa05c7c7",
             "expiry": "2026-12-22",
@@ -349,7 +340,10 @@
             "name": "VISHWAJEET KUMAR",
             "key": "0f6b755f463614767bf618c3ba1b2ac5a77c9f3cc8cc8a5eae8225f28183e2fe",
             "expiry": "2027-01-24",
-            "mode": "vip"
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
         }
     ]
 }
