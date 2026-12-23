@@ -376,6 +376,15 @@
             "name": "AJI",
             "key": "6793d56e422158ccc813013650bd05bb300aa21aca3e6584d2b1639945e4ba59",
             "expiry": "2027-01-25",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "34D LEFT"
+        },
+        {
+            "name": "CDD SONI",
+            "key": "bc909b3dd0fbc28e8c1cad4f508bcab7a618f95e9961371562d2227120e96985",
+            "expiry": "2027-01-23",
             "mode": "vip"
         }
     ]
