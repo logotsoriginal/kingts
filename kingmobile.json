@@ -385,6 +385,15 @@
             "name": "CDD SONI",
             "key": "bc909b3dd0fbc28e8c1cad4f508bcab7a618f95e9961371562d2227120e96985",
             "expiry": "2027-01-23",
+            "mode": "vip",
+            "color": "text-emerald-600 bg-emerald-50 border-emerald-200",
+            "isExp": false,
+            "st": "32D LEFT"
+        },
+        {
+            "name": "EHLE JAAN",
+            "key": "c5ec629b62d82961a5ddfeb5d043a228df74e79b1604455140673fb20c3a4a52",
+            "expiry": "2027-01-23",
             "mode": "vip"
         }
     ]
