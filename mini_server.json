@@ -5,7 +5,7 @@
     {
       "id": "p1798715365178",
       "name": "KING SOFTWARE",
-      "description": "King Ts Download Nad Install Now Ues For Fast Tatkal Software",
+      "description": "KING TS DOWNLOAD NAD INSTALL NOW TATKAL SOFTWARE",
       "btn_text": "DOWNLOAD NOW",
       "link": "https://archive.org/download/setup-king-ts-v-1.0.0/Setup%20KING%20TS%20v1.0.0.exe",
       "mode": "download",
@@ -13,8 +13,8 @@
       "tag": "SUTEP FILE",
       "show_version": true,
       "version": "1.0.0",
-      "popup": false,
-      "icon": "download",
+      "popup": true,
+      "icon": "fa-solid fa-download",
       "hidden": false
     },
     {
