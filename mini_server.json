@@ -13,7 +13,7 @@
       "tag": "SUTEP FILE",
       "show_version": true,
       "version": "1.0.0",
-      "popup": true,
+      "popup": false,
       "icon": "fa-solid fa-download",
       "hidden": false
     }
