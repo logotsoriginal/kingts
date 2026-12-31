@@ -16,6 +16,21 @@
       "popup": false,
       "icon": "download",
       "hidden": false
+    },
+    {
+      "id": "p1798715612520",
+      "name": "HUGGING FACE",
+      "description": "Hugging face per vahi URL per click karna hai to acha",
+      "btn_text": "OPEN NOW",
+      "link": "https://huggingface.co/datasets/Devlopersking/license/raw/main/king_mobile.json",
+      "mode": "iframe",
+      "theme": "blue",
+      "tag": "",
+      "show_version": false,
+      "version": "",
+      "popup": true,
+      "icon": "rocket",
+      "hidden": false
     }
   ]
 }
