@@ -1,1 +1,66 @@
-
+{
+  "brand_name": "KING TS",
+  "proxy_url": "",
+  "posts": [
+    {
+      "id": "p1",
+      "name": "Download Setup",
+      "description": "KING TS SOFTWARE DOWNLOAD AND INSTALL AND USE NOW",
+      "version": "1.0",
+      "show_version": true,
+      "link": "",
+      "btn_text": "DOWNLOAD NOW",
+      "mode": "download",
+      "popup": false,
+      "icon": "download",
+      "theme": "blue",
+      "tag": "Direct",
+      "hidden": false
+    },
+    {
+      "id": "p2",
+      "name": "Setup KING TS Videos",
+      "description": "KING TS SOFTWARE SETUP KAISE KARNA HAI FULL VIDEO",
+      "version": "",
+      "show_version": false,
+      "link": "",
+      "btn_text": "WATCH FULL VIDEO",
+      "mode": "video",
+      "popup": true,
+      "icon": "play",
+      "theme": "pink",
+      "tag": "Guide",
+      "hidden": false
+    },
+    {
+      "id": "p3",
+      "name": "GoLogin Token",
+      "description": "PREMIUM LOGIN TOKEN GENERATE NOW AND USE NOW",
+      "version": "",
+      "show_version": false,
+      "link": "",
+      "btn_text": "GENERATE TOKEN",
+      "mode": "gologin",
+      "popup": true,
+      "icon": "key",
+      "theme": "purple",
+      "tag": "Premium",
+      "hidden": false
+    },
+    {
+      "id": "p4",
+      "name": "Telegram Channel",
+      "description": "JOIN KING TS OFFICIAL TELEGRAM FOR LATEST UPDATES",
+      "version": "",
+      "show_version": false,
+      "link": "https://t.me/logotstatkal",
+      "btn_text": "JOIN CHANNEL",
+      "mode": "link",
+      "popup": false,
+      "icon": "telegram",
+      "theme": "tg",
+      "tag": "Official",
+      "hidden": false
+    }
+  ]
+}
