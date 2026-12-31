@@ -46,21 +46,6 @@
       "theme": "purple",
       "tag": "Premium",
       "hidden": false
-    },
-    {
-      "id": "p4",
-      "name": "Telegram Channel",
-      "description": "JOIN KING TS OFFICIAL TELEGRAM FOR LATEST UPDATES",
-      "version": "",
-      "show_version": false,
-      "link": "https://t.me/logotstatkal",
-      "btn_text": "JOIN CHANNEL",
-      "mode": "link",
-      "popup": false,
-      "icon": "telegram",
-      "theme": "tg",
-      "tag": "Official",
-      "hidden": false
     }
   ]
 }
