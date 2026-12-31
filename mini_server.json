@@ -3,21 +3,6 @@
   "proxy_url": "",
   "posts": [
     {
-      "id": "p1",
-      "name": "Download Setup",
-      "description": "KING TS SOFTWARE DOWNLOAD AND INSTALL AND USE NOW",
-      "version": "1.0",
-      "show_version": true,
-      "link": "",
-      "btn_text": "DOWNLOAD NOW",
-      "mode": "download",
-      "popup": false,
-      "icon": "download",
-      "theme": "blue",
-      "tag": "Direct",
-      "hidden": false
-    },
-    {
       "id": "p2",
       "name": "Setup KING TS Videos",
       "description": "KING TS SOFTWARE SETUP KAISE KARNA HAI FULL VIDEO",
