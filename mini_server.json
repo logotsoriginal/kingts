@@ -3,21 +3,6 @@
   "proxy_url": "",
   "posts": [
     {
-      "id": "p2",
-      "name": "Setup KING TS Videos",
-      "description": "KING TS SOFTWARE SETUP KAISE KARNA HAI FULL VIDEO",
-      "version": "",
-      "show_version": false,
-      "link": "",
-      "btn_text": "WATCH FULL VIDEO",
-      "mode": "video",
-      "popup": true,
-      "icon": "play",
-      "theme": "pink",
-      "tag": "Guide",
-      "hidden": false
-    },
-    {
       "id": "p3",
       "name": "GoLogin Token",
       "description": "PREMIUM LOGIN TOKEN GENERATE NOW AND USE NOW",
